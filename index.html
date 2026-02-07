@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>E-commerce product page</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kumbh+Sans:wght,YOPQ@100..900,300&display=swap" rel="stylesheet">
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/css/style-design.css" />
+    <link rel="stylesheet" href="assets/css/style-main.css" />
+     <link rel="stylesheet" href="assets/css/style-main-media.css" />
+
+   
+ </head>  
+
+<body >
+  <div class="container">
+
+<!------------ HEADER------------------>
+<header class="header">
+
+  <div class="head-title-block">
+ <div class="left-part">
+    <button class="menu" aria-label="Open menu" type="button">
+  
+      <img 
+        src="assets/images/icon-menu.svg" 
+        class="menu-burger"
+        alt="Open menu button" 
+        width="16"
+       height="15"
+      />
+        
+    </button>
+    <img src="assets/images/logo.svg" 
+         alt="logo snikers" class="logo"  
+         width="165.9" 
+         height="20"/>
+  </div>
+
+  <ul class="nav-menu text-preset-4" role="navigation"> 
+   
+    <li class="nav-item">
+      <a class="nav-link" href="#">Collections</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link active" href="#">Men</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#">Women</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#trending">About</a>
+    </li>
+   </ul> 
+
+  </div>
+
+      <div class="head-bin-block">
+
+        <div class="cart-icon-wrapper">
+        <img src="assets/images/icon-cart.svg" 
+         alt="Image cart" class="cart"  
+        />
+
+        <div class="bin-volume"></div>
+        </div>
+        <img src="assets/images/image-avatar.png" 
+         alt="Image avatar" class="avatar"  
+         width="24" 
+         height="24"/>
+      
+      </div> 
+ 
+</header>
+<hr>
+<!---------------- Мобильне меню --------------------->
+<div class="mobile-menu hidden" role="dialog" aria-label="Mobile Menu">
+  <div class="mobile-menu-header">
+    <button class="close-menu" aria-label="Close menu" type="button">
+      <img src="assets/images/icon-close.svg" alt="Close menu" />
+    </button>
+  </div>
+  <ul class="nav-menu-mobile">
+    <li><a class="mobil-link" href="#">Collections</a></li>
+    <li><a class="mobil-link" href="#">Men</a></li>
+    <li><a class="mobil-link" href="#">Women</a></li>
+    <li><a class="mobil-link" href="#">About</a></li>
+    <li><a class="mobil-link" href="#">Contact</a></li>
+      </ul>
+</div>
+
+
+<!------------ CART SHOW ------------------->
+<div class="cart-show hidden" role="dialog" aria-label="Cart window">
+
+  <h3 class="cart-show-title text-preset-3">Cart</h3>
+<div class="empty-wrapper">
+ <hr>
+  <!-- EMPTY STATE -->
+  <p class="cart-empty text-preset-3 hidden">
+    Your cart is empty.
+  </p>
+
+<div class="cart-item">
+    <img 
+    class="item-thumb" 
+    src="assets/images/image-product-1-thumbnail.jpg" 
+    alt="Product"
+    width="50"
+    height="50" />
+    <div class="item-info">
+      <p class="text-preset-3">Fall Limited Edition Sneakers</p>
+      <p class="item-info-text text-preset-3">
+        <span id="cart-line"></span>
+        <strong id="cart-total"></strong></p>
+    </div>
+    <button class="delete-btn">
+      <img src="assets/images/icon-delete.svg"
+       alt="Delete" />
+    </button> 
+   
+</div>
+
+<button class="checkout">Checkout</button>
+ </div>
+</div>
+
+
+<main class="main-wrapper">
+
+
+<!---------------- Swiper ------------->
+<section class="gallery">
+
+  <div class=" swiper big-swiper">
+
+  <div class="swiper-wrapper">
+
+    <div class="swiper-slide">
+      <img 
+      class="big-image"
+      src="assets/images/image-product-1.jpg"
+       alt="Слайд 1"
+         >
+    </div>
+
+    <div class="swiper-slide">
+       <img 
+        class="big-image"
+        src="assets/images/image-product-2.jpg"
+        alt="Слайд 2"
+        >
+    </div>
+
+    <div class="swiper-slide">
+       <img 
+       class="big-image"
+       src="assets/images/image-product-3.jpg"
+        alt="Слайд 3"
+       >
+    </div>
+
+    <div class="swiper-slide">
+       <img 
+       class="big-image"
+       src="assets/images/image-product-4.jpg"
+        alt="Слайд 4"
+        >
+    </div>
+
+  </div>
+
+    <!-- кнопки -->
+  <div class="swiper-button-prev">
+     <img 
+       class="arrow-image"
+       src="assets/images/icon-previous.svg"
+        alt="Arrow previous"
+        width="40" 
+        height="40">
+  </div>
+
+  <div class="swiper-button-next">
+       <img 
+       class="arrow-image"
+       src="assets/images/icon-next.svg"
+        alt="Arrow next"
+        width="40" 
+        height="40">
+
+  </div>
+  </div>
+
+  <!-- THUMBS -->
+  <div class="swiper thumbs-swiper">
+  <div class="swiper-wrapper">
+    <div class="swiper-slide"><img class="thumb-image" src="assets/images/image-product-1-thumbnail.jpg" /></div>
+    <div class="swiper-slide"><img class="thumb-image" src="assets/images/image-product-2-thumbnail.jpg" /></div>
+    <div class="swiper-slide"><img class="thumb-image" src="assets/images/image-product-3-thumbnail.jpg" /></div>
+    <div class="swiper-slide"><img class="thumb-image" src="assets/images/image-product-4-thumbnail.jpg" /></div>
+  </div>
+  </div>
+</section>
+
+<!---------------- Description ------------->
+<section class="description">
+
+  <h1 class="company text-preset-6" >SNEAKER COMPANY</h1>
+
+  <h2 class="fall text-preset-2">Fall Limited Edition Sneakers</h2>
+
+  <p class="desc-text text-preset-4">These low-profile sneakers are your perfect casual wear companion. Featuring a 
+  durable rubber outer sole, they'll withstand everything the weather can offer. 
+  </p>
+
+<!---------------- PRODUCT BUY ------------->
+
+  <div class="product-buy">
+
+  <div class="price-row">
+    <div class="price-left">
+      <span class="price-now text-preset-2">$125.00</span>
+      <span class="discount">50%</span>
+    </div>
+
+    <div class="price-old text-preset-3-bold">$250.00</div>
+  </div>
+
+<div class="wrapper-qty-cart">
+
+
+  <div class="qty-row">
+    <button class="qty-btn minus" type="button">
+      <img 
+       class="plus-minus"
+       src="assets/images/icon-minus.svg"
+        alt="Sigh minus"
+        width="14" 
+        height="14">
+      </button>
+
+    <span class="qty-value text-preset-3-bold">0</span>
+
+    <button class="qty-btn plus" type="button">
+      <img 
+       class="plus-minus"
+       src="assets/images/icon-plus.svg"
+        alt="Sigh plus"
+        width="14" 
+        height="14">
+      </button>
+
+  </div>
+
+  <button class="add-to-cart" type="button">
+    <div class="cart-wrapper">
+      <img src="assets/images/icon-cart.svg" alt="" class="cart-icon">
+      <p class="add">Add to cart</p>
+    </div>
+    
+   
+  </button>
+</div>
+
+
+</section>
+</main>
+  
+ <!-- <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="#">Savranska Alla</a>.
+    </footer> -->
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+
+    <div class="lightbox-modal hidden" id="lightbox">
+  <div class="lightbox-content">
+    <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+
+    <div class="lightbox-main">
+      <img id="lightbox-img" src="" alt="Preview image">
+
+           <button class="lightbox-prev">&#10094;</button>
+      <button class="lightbox-next">&#10095;</button>
+
+
+    </div>
+
+    <div class="lightbox-thumbs">
+      <img src="assets/images/image-product-1-thumbnail.jpg" onclick="openLightbox(0)" />
+      <img src="assets/images/image-product-2-thumbnail.jpg" onclick="openLightbox(1)" />
+      <img src="assets/images/image-product-3-thumbnail.jpg" onclick="openLightbox(2)" />
+      <img src="assets/images/image-product-4-thumbnail.jpg" onclick="openLightbox(3)" />
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

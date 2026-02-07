@@ -1,0 +1,105 @@
+ /* ===== CSS RESET / NORMALIZE ===== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+fieldset {
+  border: none;
+}
+
+legend {
+  border: none;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  border: none;
+    font: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: none;
+  height: auto;
+  
+}
+
+
+
+:root {
+  /* === Primary Colors === */
+  --color-white: hsl(36, 100%, 99%);
+  --color-black:  hsl(0°, 0%, 0%);  
+  
+    /* === Orange Colors === */                                        
+  --color-orange-300: hsl(35, 77%, 62%);
+   --color-orange-500: hsl(26, 100%, 55%);
+        
+    /* === Grey Colors === */
+  
+    --color-grey-50: hsl(223, 64%, 98%);
+    --color-grey-100: hsl(219, 35%, 92%);
+    --color-grey-500: hsl(219, 9%, 45%);
+    --color-grey-950: hsl(218, 12%, 13%);
+}
+ 
+/* === Text Presets === */
+
+
+.text-preset-1 {
+     font-size: 44px;
+  line-height: 48px;
+}
+
+
+.text-preset-2 {
+    font-size: 28px;
+  line-height: 32px;
+}
+
+
+.text-preset-3-bold {
+     line-height: 26px;
+}
+
+.text-preset-3 {
+     line-height: 26px;
+     font-weight: 400;
+}
+
+.text-preset-4 {
+  font-size: 15px;
+  line-height: 26px;
+  font-weight: 400;
+}
+
+.text-preset-5 {
+   font-size: 13px;
+  line-height: 16px;
+  letter-spacing: 2px;
+}
+
+.text-preset-6 {
+  
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 2px;
+}
+
